@@ -2,5 +2,103 @@
 
 All your data will be recorded in a .csv file located `/file/location/of/your/application/vanitas/src/data/VanitasVisitors.csv.`
 
+```PHP
+$fp = fopen('/location/of/your/VanitasVisitors.csv', 'r');
+while ( ($data = fgetcsv($handle) ) !== FALSE ) {
+    var_dump($data);
+}
+```
+Imagine two peoples saw your main page, you will get a code like this :
+
+```PHP
+array(20) {
+  [0]=>
+  string(10) "2019-04-07"                  // The date
+  [1]=>
+  string(8) "19:20:09"                     // The hour
+  [2]=>
+  string(9) "127.0.0.1"                    // IP
+  [3]=>
+  string(1) "1"                            // IPV4 ?
+  [4]=>
+  string(1) "0"                            // ipv6 ?
+  [5]=>
+  string(28) "http://localhost/mywebsite/" // The page visited.
+  [6]=>
+  string(0) "http://www.google.com/"       // Coming from this page
+  [7]=>
+  string(8) "France"                       // Country of this visitor
+  [8]=>
+  string(2) "FR"                           // Tag in 2 letters of the country of this visitor (often useful)
+  [9]=>
+  string(3) "FRA"                          // Tag in 3 letters of the country of this visitor (often useful)
+  [10]=>
+  string(76) "Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:66.0) Gecko/20100101 Firefox/66.0" // Raw user agent received
+  [11]=>
+  string(1) "0"                            // Is it a bot ?
+  [12]=>
+  string(7) "Firefox"                      // Which browser did your visitor used to ?
+  [13]=>
+  string(4) "66.0"                         // Which browser version ?
+  [14]=>
+  string(5) "Gecko"                        // Which webengine ?
+  [15]=>
+  string(1) "1"                            // On a device with 64 bits processor ?
+  [16]=>
+  string(1) "0"                            // On a mobile device ?
+  [17]=>
+  string(5) "Linux"                        // Which OS family (linux/windows/mac) ?
+  [18]=>
+  string(7) "unknown"                      // Which version of this OS ?
+  [19]=>
+  string(7) "unknown"                      // Which name of this OS ?
+}
+array(20) {
+  [0]=>
+  string(10) "2019-04-07"
+  [1]=>
+  string(8) "19:20:38"
+  [2]=>
+  string(9) "127.0.0.1"
+  [3]=>
+  string(1) "1"
+  [4]=>
+  string(1) "0"
+  [5]=>
+  string(28) "http://localhost/p-a-racine/"
+  [6]=>
+  string(0) ""
+  [7]=>
+  string(8) "Reserved"
+  [8]=>
+  string(2) "ZZ"
+  [9]=>
+  string(3) "ZZZ"
+  [10]=>
+  string(76) "Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:66.0) Gecko/20100101 Firefox/66.0"
+  [11]=>
+  string(1) "0"
+  [12]=>
+  string(7) "Firefox"
+  [13]=>
+  string(4) "66.0"
+  [14]=>
+  string(5) "Gecko"
+  [15]=>
+  string(1) "1"
+  [16]=>
+  string(1) "0"
+  [17]=>
+  string(5) "Linux"
+  [18]=>
+  string(7) "unknown"
+  [19]=>
+  string(7) "unknown"
+}
+
+```
+
+
+
 TODO explain how parse csv files
 TODO suggest usage of yield
