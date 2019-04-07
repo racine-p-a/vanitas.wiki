@@ -3,6 +3,7 @@
 All your data will be recorded in a .csv file located `/file/location/of/your/application/vanitas/src/data/VanitasVisitors.csv.`
 
 ```PHP
+// Naive, simple and inefficient way to get your data. See below to get an efficient way.
 $fp = fopen('/location/of/your/VanitasVisitors.csv', 'r');
 while ( ($data = fgetcsv($handle) ) !== FALSE ) {
     var_dump($data);
@@ -13,11 +14,11 @@ Imagine two peoples saw your main page, you will get a code like this :
 ```PHP
 array(20) {
   [0]=>
-  string(10) "2019-04-07"                  // The date
+  string(10) "2019-04-07"                  // The date when they come to this page.
   [1]=>
-  string(8) "19:20:09"                     // The hour
+  string(8) "19:20:09"                     // The hour when they come to this page.
   [2]=>
-  string(9) "127.0.0.1"                    // IP
+  string(9) "127.0.0.1"                    // Their IP.
   [3]=>
   string(1) "1"                            // IPV4 ?
   [4]=>
@@ -97,8 +98,4 @@ array(20) {
 }
 
 ```
-
-
-
-TODO explain how parse csv files
 TODO suggest usage of yield
