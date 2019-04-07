@@ -12,7 +12,7 @@ while ( ($data = fgetcsv($handle) ) !== FALSE ) {
     var_dump($data);
 }
 ```
-Imagine two peoples saw your main page, you will get a code like this :
+Imagine two peoples saw your main page, you will get a result like this :
 
 ```PHP
 array(20) {    // Your first visitor
@@ -110,7 +110,9 @@ If you have thousands and thousands of records, your tries to read your data mig
 ```PHP
 // Import a class that will iterate on your file.
 require_once 'path/to/your/vanitas/folder/vanitas/src/BigFileIterator.php';
-$largefile = new BigFileIterator( 'path/to/your/folder/vanitas/src/data/geo-ip/IpToCountry.csv');
+$largefile = new BigFileIterator(
+    'path/to/your/folder/vanitas/src/data/geo-ip/IpToCountry.csv'
+);
 $iterator = $largefile->iterate("Text");
 // You can now browse all your recorded data.
 foreach ($iterator as $line) {
