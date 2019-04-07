@@ -3,8 +3,9 @@
 All your data will be recorded in a .csv file located `/file/location/of/your/application/vanitas/src/data/VanitasVisitors.csv.`
 
 ```PHP
-// Naive, simple and inefficient way to get your data.
-// See below to get an efficient way.
+/* Naive, simple and inefficient way to get your data.
+ * See below to get an efficient way.
+ */
 $fp = fopen('/location/of/your/VanitasVisitors.csv', 'r');
 while ( ($data = fgetcsv($handle) ) !== FALSE ) {
     var_dump($data);
