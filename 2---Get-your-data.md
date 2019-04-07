@@ -15,7 +15,7 @@ while ( ($data = fgetcsv($handle) ) !== FALSE ) {
 Imagine two peoples saw your main page, you will get a code like this :
 
 ```PHP
-array(20) {
+array(20) {    // Your first visitor
   [0]=>
   string(10) "2019-04-07"                  // The date when they come to this page.
   [1]=>
@@ -58,7 +58,7 @@ Firefox/66.0"                             // Raw user agent received
   [19]=>
   string(7) "unknown"                      // Which name of this OS ?
 }
-array(20) {
+array(20) {     // Your second visitor
   [0]=>
   string(10) "2019-04-07"
   [1]=>
