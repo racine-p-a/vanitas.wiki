@@ -18,11 +18,3 @@ Yep, that's now installed. What about using it now ?
 `require_once 'location/of/yourvanitas/folder/vanitas.php';`
 
 If you have a [MVC](https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93controller) or [MVP](https://en.wikipedia.org/wiki/Model%E2%80%93view%E2%80%93presenter) pattern on your application, you can simply add the line on your controllers instead of your pages. If you have a main controller or an abstract controller, you can put this line of code in it once for your entire application.
-
-## Get your data
-
-All your data will be recorded in a .csv file located `/file/location/of/your/application/vanitas/src/data/VanitasVisitors.csv.`
-
-TODO explain how parse csv files
-TODO suggest usage of yield
-
