@@ -101,6 +101,20 @@ array(20) {     // Your second visitor
   [19]=>
   string(7) "unknown"
 }
-
 ```
-TODO suggest usage of yield
+
+### Efficient way
+
+If you have thousands and thousands of records, your tries to read your data might be quite long and could overload your server. So, I prepared for you something that I hope will be efficient. :D
+
+```PHP
+// Import a class that will iterate on your file.
+require_once 'path/to/your/vanitas/folder/vanitas/src/BigFileIterator.php';
+$largefile = new BigFileIterator( 'path/to/your/folder/vanitas/src/data/geo-ip/IpToCountry.csv');
+$iterator = $largefile->iterate("Text");
+// You can now browse all your recorded data.
+foreach ($iterator as $line) {
+    // Do whatever stuff you want for each line.
+    var_dump($line); // Example : display each line.
+}
+```
