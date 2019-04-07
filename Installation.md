@@ -1,5 +1,3 @@
-Welcome to the vanitas wiki!
-
 # How to install
 
 ## Place the files
