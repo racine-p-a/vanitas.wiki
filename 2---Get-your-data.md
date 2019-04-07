@@ -30,11 +30,12 @@ array(20) {
   [7]=>
   string(8) "France"                       // Country of this visitor
   [8]=>
-  string(2) "FR"                           // Tag in 2 letters of the country of this visitor (often useful)
-  [9]=>
-  string(3) "FRA"                          // Tag in 3 letters of the country of this visitor (often useful)
-  [10]=>
-  string(76) "Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:66.0) Gecko/20100101 Firefox/66.0" // Raw user agent received
+  string(2) "FR"                           // Tag in 2 letters of the country
+  [9]=>                                    //  of this visitor (often useful)
+  string(3) "FRA"                          // Tag in 3 letters of the country
+  [10]=>                                   // of this visitor (often useful)
+  string(76) "Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:66.0) Gecko/20100101 
+Firefox/66.0"                             // Raw user agent received
   [11]=>
   string(1) "0"                            // Is it a bot ?
   [12]=>
@@ -76,7 +77,8 @@ array(20) {
   [9]=>
   string(3) "ZZZ"
   [10]=>
-  string(76) "Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:66.0) Gecko/20100101 Firefox/66.0"
+  string(76) "Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:66.0)
+ Gecko/20100101 Firefox/66.0"
   [11]=>
   string(1) "0"
   [12]=>
